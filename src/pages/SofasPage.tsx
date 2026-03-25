@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import SiteFooter from "@/components/SiteFooter";
 import { media } from "@/lib/media";
 
 const products = [
@@ -90,11 +91,7 @@ const SofasPage = () => {
         </div>
       </section>
 
-      <footer className="py-14 px-6 text-center border-t border-border bg-secondary/30">
-        <p className="text-sm text-muted-foreground font-serif">
-          © {new Date().getFullYear()} Gerrard Schrank and Son&apos;s Furniture LLC
-        </p>
-      </footer>
+      <SiteFooter />
     </motion.div>
   );
 };
